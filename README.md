@@ -250,3 +250,20 @@ Etiquetas:
 ```
 
 ---
+
+# CSS (cascading style sheets)
+cascada de hojas de estilo, es el documento que nso permite darle estilo a nuestros elementos, posisionar, escalar, color, y transiciones.
+## maneras de como aplicacion css a nuestro dicumento html
+### 1. en linea 
+esta manera de aplicar css es asiendo uso de los atributos de una elemento en este caso en especial usando el atributo `style`
+```html
+<p style="color:blue;size:23px">
+    Este es un párrafo con estilo.
+</p>
+```
+
+> [!TIP] en el caso de los enbibidos y los de archivo externo hay que entender sobre selectores: son manera de como yo identifico un elemento dentro de un documento de html, selector por etiqueta, id  y clase, en el diseño web se recomienda solo usar los selectores de tipo clase.
+
+### 2. embebidos 
+este tipo de aplicar estilo nos permite hacer uso de la etiqueta style para poder estilar nuestro elemento, por convencio esta etiqueta al ser de configuracion se debe usar en `head` 
+### 3. archivo externo
