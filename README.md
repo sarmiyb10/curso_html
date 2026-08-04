@@ -267,3 +267,5 @@ esta manera de aplicar css es asiendo uso de los atributos de una elemento en es
 ### 2. embebidos 
 este tipo de aplicar estilo nos permite hacer uso de la etiqueta style para poder estilar nuestro elemento, por convencio esta etiqueta al ser de configuracion se debe usar en `head` 
 ### 3. archivo externo
+es la manera correcta y mnas usada para apliacar estilo dentro de un documento`html`, para asociar un archivo externo lo tenemos que haser en nuestra etiqueta de configuracion `head`, asiendo uso de la etiqueta `link` a travez de su atributo `hrf`, en este atributo le indicamos la ruta del archivo que se deb asociar. 
+> [!TIP] **Observacion:** una ruta absoluta es la ruta completa del archivo ejm: C:\Users\WILLIAN\OneDrive\Documentos\curso_html, y una ruta relativa es la direccion actual del proyecto ejm: `./`

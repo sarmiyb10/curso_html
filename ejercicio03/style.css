@@ -1,0 +1,61 @@
+/*selectores basicos*/
+/*Por etiqueta*/
+p{
+    color: blue; /*esta propiedad es para darle color al contenido*/
+}
+ /*por clase (reutilizable)*/
+ .boton{
+    background: red ;
+ }
+ /*por atributo*/
+ input[type="text"]{
+    color: brown;
+ }
+ /*combinado: hijo directo*/
+ nav > a{
+    text-decoration: none; /*propiedad para quitar el subrrayado de las etiquetas a* */
+ }
+
+ /* modelo de caja*/ 
+ div{
+    background: pink;
+
+    width: 100px;  /*ancho del elemento*/
+    height: 80px;  /*alto del elemento*/
+    
+    /* se usa para el espacio que debe tener el contenido dentro de la caja*/
+    padding-top: 5px;
+    padding-left: 10px;
+    /*padding:5px; esto le dara 5 pixeles a los 4 lados del padding */
+
+    border-radius: 10px; /*esquinas redondeadas*/
+    border: 2px solid black; /**/
+
+    margin-top: 20px;
+ }
+
+ /*COLORES , FUENTES Y TEXTO*/
+ .color-hexa{
+    color: #0be024;
+ }
+ .color-rgb{
+    color:rgb(100, 0, 50);/* cada valor se relaciona pocisionalmente a las letras y sus
+     valores van del 0 al 255*/
+ }
+ .color-trans{
+    color: rgba(17, 180, 192, 0.5); /* valores de red, green, blue y alpha (transparencia) */
+ }
+ /*fuentes*/
+ .fuentes-estilizada{
+    font-family: 'Black Ops One', verdana, sans-serif;
+    font-size: 1 em ;/* tamaño a la fuente 1em equivale a 12px*/
+    font-weight: 100;/* especificar el grosor de la linea de la fuente sus valores van del
+     100 al 900 se relaciona con el estilo negrita siendo 900 es negrita y 100 la linea mass delgada*/
+    line-height: 1.5em; /*espaciado entre lineas*/ 
+ }
+ /*transformaciones */
+ .texto-transfor{
+    text-align: center;
+    text-decoration: 4px underline dashed black;
+    text-transform: capitalize; /* tenemos las propiedades uppercase(mayuscula)lowercase (minuscula)*/
+ }
